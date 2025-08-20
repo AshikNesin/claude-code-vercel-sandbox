@@ -58,6 +58,7 @@ After completing the setup, run the following command to start the application:
 ```bash
 node --env-file .env.local ./index.js
 ```
+<img width="3002" height="492" alt="2025-08-20 at 09 23 42@2x" src="https://github.com/user-attachments/assets/3102cd26-f94d-4d50-840e-eab2d256d48d" />
 
 ## Documentation
 
