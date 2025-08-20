@@ -5,15 +5,13 @@ This repository demonstrates how to run Claude Code on Vercel Sandbox.
 
 ## Vercel Sandbox
 
-Vercel Sandbox is an ephemeral compute primitive designed to safely run untrusted or user-generated code on Vercel. It supports dynamic, real-time workloads for AI agents, code generation, and developer experimentation.
+> Vercel Sandbox is an ephemeral compute primitive designed to safely run untrusted or user-generated code on Vercel. It supports dynamic, real-time workloads for AI agents, code generation, and developer experimentation.
 
 **Key Features:**
 - Execute untrusted or third-party code securely.
 - Build dynamic, interactive experiences (e.g., AI-powered UI builders, language playgrounds).
 - Test backend logic in isolation with access to logs, file edits, and live previews.
 - Run a development server to test your application.
-
-Vercel Sandbox is available in **Beta** on [all plans](https://vercel.com/docs/plans).
 
 For more details, see the [Vercel Sandbox documentation](https://vercel.com/docs/vercel-sandbox).
 
